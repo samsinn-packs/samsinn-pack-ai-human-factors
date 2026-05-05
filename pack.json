@@ -1,0 +1,11 @@
+{
+  "name": "ai-human-factors",
+  "description": "A technical primer on AI systems for Human Factors and Safety specialists.",
+  "version": "0.2.0",
+  "wikis": [
+    {
+      "name": "AI Human Factors Wiki",
+      "url": "https://samsinn-wikis.github.io/ai-human-factors-wiki/"
+    }
+  ]
+}
